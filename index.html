@@ -2,48 +2,97 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NFL draft order if eliminated teams played for picks</title>
 <style>
-:root{--bg:#faf9f6;--card:#fff;--ink:#1d1d1b;--mute:#6b6a65;--line:#e4e2db;--up:#0a7a4b;--down:#b3372b;--acc:#1f4e8c;--accbg:#e8eef7}
-@media (prefers-color-scheme:dark){:root{--bg:#161614;--card:#1f1f1c;--ink:#ecebe6;--mute:#a09e96;--line:#34332f;--up:#4fc48c;--down:#f08a7c;--acc:#8fb4ea;--accbg:#26313f}}
+:root{--bg:#faf9f6;--card:#fff;--ink:#1d1d1b;--mute:#6b6a65;--line:#e4e2db;--up:#0a7a4b;--down:#b3372b;--acc:#1f4e8c}
+@media (prefers-color-scheme:dark){:root{--bg:#161614;--card:#1f1f1c;--ink:#ecebe6;--mute:#a09e96;--line:#34332f;--up:#4fc48c;--down:#f08a7c;--acc:#8fb4ea}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:1060px;margin:0 auto;padding:28px 18px 60px}h1{font-size:26px;line-height:1.2;margin:0 0 8px}h2{font-size:18px;margin:34px 0 10px}
-p{margin:0 0 10px}.mute{color:var(--mute)}.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+main{max-width:1100px;margin:0 auto;padding:28px 18px 60px}h1{font-size:26px;line-height:1.2;margin:0 0 8px}h2{font-size:18px;margin:34px 0 10px}
+p{margin:0 0 10px}.mute{color:var(--mute)}a{color:var(--acc)}.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
 th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);font-weight:600}tr:last-child td{border-bottom:0}.n{text-align:right}
-a{color:var(--acc)}.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.tm{font-weight:700}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.tm{font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body><main>
 <h1>What if eliminated NFL teams played for draft position?</h1>
-<p class="mute">The last 15 drafts, re-ordered. Once a team is mathematically out of the playoff race it earns 3 points per win and 1 per tie; most points picks first. Ties go to the team with more post-elimination games, then to the worse record.</p>
+<p class="mute">The last 15 drafts, re-ordered. Once a team is out of the playoff race it earns draft points for winning; most points picks first. Ties go to the team with more scoring games, then to the worse record. Change the rule below and everything recalculates.</p>
 
-<style>.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 12px}.tabs button{font:inherit;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}#blurb{margin:0 0 12px}</style>
+<style>.rules{display:flex;flex-wrap:wrap;gap:14px 22px;margin:20px 0 6px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px}.rules label{display:flex;flex-direction:column;gap:4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);font-weight:600}.rules select{font:15px system-ui,sans-serif;padding:6px 8px;border-radius:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-transform:none;letter-spacing:0;font-weight:400;max-width:100%}#ruletext{margin:8px 2px 0}</style>
+<div class="rules">
+<label>Points start counting<select id="start">
+<option value="official">When officially eliminated (with tiebreakers)</option>
+<option value="record">When eliminated on record alone</option>
+<option value="week10">After week 10, for every non-playoff team</option></select></label>
+<label>Points per game<select id="score">
+<option value="flat">3 for a win, 1 for a tie</option>
+<option value="weighted">Weighted by the opponent's final record</option></select></label>
+</div>
+<p class="mute" id="ruletext"></p>
+
+<style>.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 12px}.tabs button{font:inherit;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}#blurb{margin:0 0 12px}</style>
 <div class="tabs" id="tabs"></div>
 <p id="blurb"></p>
-<div class="wrap"><table><thead><tr><th class="n">New pick</th><th>Team</th><th>Record</th><th class="n">Actual pick</th><th class="n">Move</th><th>Eliminated</th><th>Record after</th><th class="n">Draft pts</th><th>Player actually taken at this pick</th><th>Really picked by</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th class="n">New pick</th><th>Team</th><th>Record</th><th class="n">Actual pick</th><th class="n">Move</th><th>Points start</th><th>Record after</th><th class="n">Draft pts</th><th>Player actually taken at this pick</th><th>Really picked by</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="mute" style="margin-top:8px">Playoff teams keep their real slots after these. "Actual pick" is the slot the team earned before any trades.</p>
 
 <h2>Who would have held the first pick</h2>
-<div class="wrap"><table><thead><tr><th>Draft</th><th>New #1</th><th>Actual slot</th><th>Run after elimination</th><th>Player taken #1</th><th>Really picked by</th><th>Real worst team</th><th>Its new slot</th></tr></thead><tbody id="ones"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th>Draft</th><th>New #1</th><th>Actual slot</th><th>Run after start</th><th>Player taken #1</th><th>Really picked by</th><th>Real worst team</th><th>Its new slot</th></tr></thead><tbody id="ones"></tbody></table></div>
+
+<h2>Which teams gain and lose the most</h2>
+<p class="mute">Net first-round slots gained (or lost) over all 15 drafts under the selected rule, counting only years the team missed the playoffs.</p>
+<div class="wrap"><table><thead><tr><th>Team</th><th class="n">Non-playoff years</th><th class="n">Moved up</th><th class="n">Pushed back</th><th class="n">Net slots</th><th class="n">Avg per year</th></tr></thead><tbody id="net"></tbody></table></div>
 
 <h2>How this was worked out</h2>
-<p><b>Elimination.</b> A team counts as eliminated on the first day when no combination of remaining results lets it finish tied or better, on record, for its division or a wild-card spot. This was solved exactly for every team and game day, but on win percentage only. The NFL's tiebreakers sometimes eliminate a team a week sooner, so a few teams would start scoring slightly earlier under the official definition.</p>
-<p><b>Scoring.</b> Only games played on days after the elimination day count. Teams knocked out on the final day, or only on a tiebreaker, have zero games and zero points, and line up in reverse order of record behind everyone who scored.</p>
-<p><b>Players.</b> The player shown is whoever was really taken at that pick number, regardless of trades. "Really picked by" is the team that made that selection; where it differs from the team that earned the slot, the pick was traded, sometimes more than once. Team behavior is held fixed: results are the real ones, although the whole point of the rule is that teams would have played those games differently.</p>
+<p><b>Official elimination.</b> A team is out on the first day when no set of remaining results gets it into the playoffs under the NFL's tiebreakers (head-to-head, division and conference record, common games, strength of victory, strength of schedule). Dates where a team could still tie on record are settled by searching for a full set of results that gets it in; if hundreds of targeted attempts find none, it counts as eliminated. That search is not a proof, so an exotic strength-of-victory path could occasionally be missed. The tiebreaker code reproduces all 15 real playoff fields, and the dates match the published ones in every case spot-checked.</p>
+<p><b>Record alone.</b> The looser test: a team stays alive as long as it could still finish level on win percentage for a playoff spot, even if it would lose every tiebreaker.</p>
+<p><b>After week 10.</b> No elimination test at all: every team that ended up missing the playoffs scores its games from week 11 on.</p>
+<p><b>Opponent-weighted points.</b> The 3 for a win (or 1 for a tie) is multiplied by the beaten team's final regular-season win percentage, so beating a 12-5 team is worth 2.12 and beating a 4-13 team 0.71.</p>
+<p><b>Counting games.</b> Under the elimination rules only games played on days after the elimination day count. Teams with no scoring games line up in reverse order of record behind everyone else.</p>
+<p><b>Players and trades.</b> The player shown is whoever was really taken at that pick number. "Really picked by" is the team that made that selection; where it differs from the team that earned the slot, the pick was traded, sometimes more than once. Real results are held fixed, although the whole point of the rule is that teams would have played those games differently.</p>
 <p class="mute">Game results and draft picks: <a href="https://github.com/nflverse/nflverse-data">nflverse</a>. Code and data: <a href="https://github.com/austinbrian/anti-tank">github.com/austinbrian/anti-tank</a>.</p>
 <script>
-fetch('data/draft.json').then(r=>r.json()).then(DATA=>{
-const tabs=document.getElementById('tabs'),rows=document.getElementById('rows'),blurb=document.getElementById('blurb');
-const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-function by(r){return `<span class="tm">${esc(r.pickedBy)}</span>`+(r.tradedFrom?` <span class="mute">via trade (slot earned by ${esc(r.tradedFrom)})</span>`:'')}
-function mv(r){const d=r.actual-r.slot;return d>0?`<span class="up">▲ ${d}</span>`:d<0?`<span class="down">▼ ${-d}</span>`:'<span class="mute">–</span>'}
-function show(y){
-  [...tabs.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==y));
-  const D=DATA.find(d=>d.draft==y),top=D.rows[0],worst=D.rows.find(r=>r.actual==1);
-  const big=[...D.rows].sort((a,b)=>(b.actual-b.slot)-(a.actual-a.slot))[0];
-  blurb.innerHTML=`<b>${D.draft} draft</b> (${D.season} season): ${esc(top.team)} would pick first with ${top.pts} points from a ${top.after} finish`+(worst.slot==1?', the same team that really held the top slot.':`; ${esc(worst.team)}, the real worst team, drops to ${worst.slot}.`)+(big.actual-big.slot>0&&big!==top?` Biggest climb: ${esc(big.team)}, ${big.actual} to ${big.slot}.`:'');
-  rows.innerHTML=D.rows.map(r=>`<tr><td class="n"><b>${r.slot}</b></td><td class="tm">${esc(r.team)}</td><td>${r.rec}</td><td class="n">${r.actual}</td><td class="n">${mv(r)}</td><td>${r.elimWeek?'after week '+r.elimWeek+(r.gp?'':' (final)'):'<span class="mute">tiebreaker only</span>'}</td><td>${r.gp?r.after:'<span class="mute">no games</span>'}</td><td class="n">${r.pts}</td><td>${esc(r.player)} <span class="mute">${esc(r.pos)}, ${esc(r.college)}</span></td><td>${by(r)}</td></tr>`).join('');
+function compute(D,start,score){
+  const rows=D.teams.map(t=>{
+    const e=start=='official'?t.elim:start=='record'?t.elimRec:null;
+    const gs=t.games.filter(g=>start=='week10'?g[0]>=11:(e&&g[1]>e));
+    let w=0,l=0,ti=0,pts=0;
+    for(const g of gs){g[2]==3?w++:g[2]==1?ti++:l++;pts+=score=='flat'?g[2]:g[2]*g[3]}
+    return {team:t.team,rec:t.rec,actual:t.actual,gp:gs.length,after:`${w}-${l}`+(ti?`-${ti}`:''),pts:Math.round(pts*100)/100,
+      startWeek:start=='week10'?11:start=='official'?t.elimWeek:t.elimRecWeek,ended:start!='week10'&&!e};
+  });
+  rows.sort((a,b)=>b.pts-a.pts||b.gp-a.gp||a.actual-b.actual);
+  rows.forEach((r,i)=>{r.slot=i+1;Object.assign(r,D.picks[i])});
+  return rows;
 }
-DATA.forEach(d=>{const b=document.createElement('button');b.textContent=d.draft;b.onclick=()=>show(d.draft);tabs.appendChild(b)});
-document.getElementById('ones').innerHTML=DATA.map(D=>{const t=D.rows[0],w=D.rows.find(r=>r.actual==1);return `<tr><td>${D.draft}</td><td class="tm">${esc(t.team)}</td><td>${t.actual}</td><td>${t.after} (${t.pts} pts)</td><td>${esc(t.player)} <span class="mute">${esc(t.pos)}</span></td><td>${by(t)}</td><td class="tm">${esc(w.team)} <span class="mute" style="font-weight:400">${w.rec}</span></td><td>${w.slot}</td></tr>`}).join('');
-show(DATA[0].draft);
+if(typeof module!='undefined')module.exports={compute};
+</script>
+<script>
+(window.DATA?Promise.resolve(window.DATA):fetch('data/draft.json').then(r=>r.json())).then(DATA=>{
+const $=id=>document.getElementById(id),tabs=$('tabs'),sel={start:$('start'),score:$('score')};
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const by=r=>`<span class="tm">${esc(r.pickedBy)}</span>`+(r.tradedFrom?` <span class="mute">via trade (slot earned by ${esc(r.tradedFrom)})</span>`:'');
+const mv=r=>{const d=r.actual-r.slot;return d>0?`<span class="up">▲ ${d}</span>`:d<0?`<span class="down">▼ ${-d}</span>`:'<span class="mute">–</span>'};
+const fmt=p=>sel.score.value=='flat'?p:p.toFixed(2);
+const TEXT={official:'Scoring starts the day after a team is eliminated under the NFL\'s real tiebreakers.',record:'Scoring starts the day after a team can no longer even tie on record for a playoff spot. Tiebreakers are ignored, so some teams start a week later than they officially would.',week10:'Every team that ended up missing the playoffs scores all of its games from week 11 on.',
+  flat:' A win is 3 points and a tie 1.',weighted:' Points are multiplied by the beaten opponent\'s final win percentage, so a win over a good team is worth more.'};
+let year=DATA[0].draft;
+function render(){
+  const st=sel.start.value,sc=sel.score.value;
+  $('ruletext').textContent=TEXT[st]+TEXT[sc];
+  const all=DATA.map(D=>({D,rows:compute(D,st,sc)}));
+  [...tabs.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==year));
+  const {D,rows}=all.find(x=>x.D.draft==year),top=rows[0],worst=rows.find(r=>r.actual==1);
+  const big=[...rows].sort((a,b)=>(b.actual-b.slot)-(a.actual-a.slot))[0];
+  $('blurb').innerHTML=`<b>${D.draft} draft</b> (${D.season} season): ${esc(top.team)} would pick first with ${fmt(top.pts)} points from a ${top.after} finish`+(worst.slot==1?', the same team that really held the top slot.':`; ${esc(worst.team)}, the real worst team, drops to ${worst.slot}.`)+(big.actual-big.slot>0&&big!==top?` Biggest climb: ${esc(big.team)}, ${big.actual} to ${big.slot}.`:'');
+  $('rows').innerHTML=rows.map(r=>`<tr><td class="n"><b>${r.slot}</b></td><td class="tm">${esc(r.team)}</td><td>${r.rec}</td><td class="n">${r.actual}</td><td class="n">${mv(r)}</td><td>${st=='week10'?'week 11':r.ended?'<span class="mute">never (out on the final day)</span>':'after week '+r.startWeek+(r.gp?'':' <span class="mute">(final)</span>')}</td><td>${r.gp?r.after:'<span class="mute">no games</span>'}</td><td class="n">${fmt(r.pts)}</td><td>${esc(r.player)} <span class="mute">${esc(r.pos)}, ${esc(r.college)}</span></td><td>${by(r)}</td></tr>`).join('');
+  $('ones').innerHTML=all.map(({D,rows})=>{const t=rows[0],w=rows.find(r=>r.actual==1);return `<tr><td>${D.draft}</td><td class="tm">${esc(t.team)}</td><td>${t.actual}</td><td>${t.after} (${fmt(t.pts)} pts)</td><td>${esc(t.player)} <span class="mute">${esc(t.pos)}</span></td><td>${by(t)}</td><td class="tm">${esc(w.team)} <span class="mute" style="font-weight:400">${w.rec}</span></td><td>${w.slot}</td></tr>`}).join('');
+  const FR={SD:'LAC',OAK:'LV',STL:'LAR'},agg={};
+  all.forEach(({rows})=>rows.forEach(r=>{const k=FR[r.team]||r.team,a=agg[k]||(agg[k]={n:0,up:0,dn:0,net:0});const d=r.actual-r.slot;a.n++;a.net+=d;d>0?a.up++:d<0&&a.dn++}));
+  $('net').innerHTML=Object.entries(agg).sort((a,b)=>b[1].net-a[1].net).map(([k,a])=>`<tr><td class="tm">${k}</td><td class="n">${a.n}</td><td class="n">${a.up}</td><td class="n">${a.dn}</td><td class="n">${a.net>0?`<span class="up">+${a.net}</span>`:a.net<0?`<span class="down">${a.net}</span>`:'0'}</td><td class="n">${(a.net/a.n).toFixed(1)}</td></tr>`).join('');
+}
+DATA.forEach(d=>{const b=document.createElement('button');b.textContent=d.draft;b.onclick=()=>{year=d.draft;render()};tabs.appendChild(b)});
+sel.start.onchange=sel.score.onchange=render;
+try{const s=JSON.parse(localStorage.getItem('antitank')||'{}');if(s.start)sel.start.value=s.start;if(s.score)sel.score.value=s.score}catch(e){}
+const save=()=>{try{localStorage.setItem('antitank',JSON.stringify({start:sel.start.value,score:sel.score.value}))}catch(e){}};
+sel.start.addEventListener('change',save);sel.score.addEventListener('change',save);
+render();
 }).catch(e=>{document.getElementById('blurb').textContent='Could not load data: '+e});
 </script></main></body></html>
