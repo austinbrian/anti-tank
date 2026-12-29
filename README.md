@@ -26,7 +26,9 @@ lets it finish tied or better, on win percentage, for its division or a
 wild-card spot. NFL tiebreakers are not modeled, so the official elimination
 date is occasionally a week earlier. Only games on days after elimination score.
 
-The player shown at each slot is whoever was really taken at that pick number.
+The player shown at each slot is whoever was really taken at that pick number,
+along with the team that really made the pick. Where that team is not the one
+that earned the slot, the pick was traded (possibly more than once).
 Real results are held fixed, though teams would obviously have played those
 games differently under this rule.
 

@@ -18,31 +18,32 @@ a{color:var(--acc)}.up{color:var(--up);font-weight:600}.down{color:var(--down);f
 <style>.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 12px}.tabs button{font:inherit;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}#blurb{margin:0 0 12px}</style>
 <div class="tabs" id="tabs"></div>
 <p id="blurb"></p>
-<div class="wrap"><table><thead><tr><th class="n">New pick</th><th>Team</th><th>Record</th><th class="n">Actual pick</th><th class="n">Move</th><th>Eliminated</th><th>Record after</th><th class="n">Draft pts</th><th>Player actually taken at this pick</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th class="n">New pick</th><th>Team</th><th>Record</th><th class="n">Actual pick</th><th class="n">Move</th><th>Eliminated</th><th>Record after</th><th class="n">Draft pts</th><th>Player actually taken at this pick</th><th>Really picked by</th></tr></thead><tbody id="rows"></tbody></table></div>
 <p class="mute" style="margin-top:8px">Playoff teams keep their real slots after these. "Actual pick" is the slot the team earned before any trades.</p>
 
 <h2>Who would have held the first pick</h2>
-<div class="wrap"><table><thead><tr><th>Draft</th><th>New #1</th><th>Actual slot</th><th>Run after elimination</th><th>Player taken #1</th><th>Real worst team</th><th>Its new slot</th></tr></thead><tbody id="ones"></tbody></table></div>
+<div class="wrap"><table><thead><tr><th>Draft</th><th>New #1</th><th>Actual slot</th><th>Run after elimination</th><th>Player taken #1</th><th>Really picked by</th><th>Real worst team</th><th>Its new slot</th></tr></thead><tbody id="ones"></tbody></table></div>
 
 <h2>How this was worked out</h2>
 <p><b>Elimination.</b> A team counts as eliminated on the first day when no combination of remaining results lets it finish tied or better, on record, for its division or a wild-card spot. This was solved exactly for every team and game day, but on win percentage only. The NFL's tiebreakers sometimes eliminate a team a week sooner, so a few teams would start scoring slightly earlier under the official definition.</p>
 <p><b>Scoring.</b> Only games played on days after the elimination day count. Teams knocked out on the final day, or only on a tiebreaker, have zero games and zero points, and line up in reverse order of record behind everyone who scored.</p>
-<p><b>Players.</b> The player shown is whoever was really taken at that pick number, regardless of which team made the pick or any trades. Team behavior is held fixed: results are the real ones, although the whole point of the rule is that teams would have played those games differently.</p>
+<p><b>Players.</b> The player shown is whoever was really taken at that pick number, regardless of trades. "Really picked by" is the team that made that selection; where it differs from the team that earned the slot, the pick was traded, sometimes more than once. Team behavior is held fixed: results are the real ones, although the whole point of the rule is that teams would have played those games differently.</p>
 <p class="mute">Game results and draft picks: <a href="https://github.com/nflverse/nflverse-data">nflverse</a>. Code and data: <a href="https://github.com/austinbrian/anti-tank">github.com/austinbrian/anti-tank</a>.</p>
 <script>
 fetch('data/draft.json').then(r=>r.json()).then(DATA=>{
 const tabs=document.getElementById('tabs'),rows=document.getElementById('rows'),blurb=document.getElementById('blurb');
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function by(r){return `<span class="tm">${esc(r.pickedBy)}</span>`+(r.tradedFrom?` <span class="mute">via trade (slot earned by ${esc(r.tradedFrom)})</span>`:'')}
 function mv(r){const d=r.actual-r.slot;return d>0?`<span class="up">▲ ${d}</span>`:d<0?`<span class="down">▼ ${-d}</span>`:'<span class="mute">–</span>'}
 function show(y){
   [...tabs.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==y));
   const D=DATA.find(d=>d.draft==y),top=D.rows[0],worst=D.rows.find(r=>r.actual==1);
   const big=[...D.rows].sort((a,b)=>(b.actual-b.slot)-(a.actual-a.slot))[0];
   blurb.innerHTML=`<b>${D.draft} draft</b> (${D.season} season): ${esc(top.team)} would pick first with ${top.pts} points from a ${top.after} finish`+(worst.slot==1?', the same team that really held the top slot.':`; ${esc(worst.team)}, the real worst team, drops to ${worst.slot}.`)+(big.actual-big.slot>0&&big!==top?` Biggest climb: ${esc(big.team)}, ${big.actual} to ${big.slot}.`:'');
-  rows.innerHTML=D.rows.map(r=>`<tr><td class="n"><b>${r.slot}</b></td><td class="tm">${esc(r.team)}</td><td>${r.rec}</td><td class="n">${r.actual}</td><td class="n">${mv(r)}</td><td>${r.elimWeek?'after week '+r.elimWeek+(r.gp?'':' (final)'):'<span class="mute">tiebreaker only</span>'}</td><td>${r.gp?r.after:'<span class="mute">no games</span>'}</td><td class="n">${r.pts}</td><td>${esc(r.player)} <span class="mute">${esc(r.pos)}, ${esc(r.college)}</span></td></tr>`).join('');
+  rows.innerHTML=D.rows.map(r=>`<tr><td class="n"><b>${r.slot}</b></td><td class="tm">${esc(r.team)}</td><td>${r.rec}</td><td class="n">${r.actual}</td><td class="n">${mv(r)}</td><td>${r.elimWeek?'after week '+r.elimWeek+(r.gp?'':' (final)'):'<span class="mute">tiebreaker only</span>'}</td><td>${r.gp?r.after:'<span class="mute">no games</span>'}</td><td class="n">${r.pts}</td><td>${esc(r.player)} <span class="mute">${esc(r.pos)}, ${esc(r.college)}</span></td><td>${by(r)}</td></tr>`).join('');
 }
 DATA.forEach(d=>{const b=document.createElement('button');b.textContent=d.draft;b.onclick=()=>show(d.draft);tabs.appendChild(b)});
-document.getElementById('ones').innerHTML=DATA.map(D=>{const t=D.rows[0],w=D.rows.find(r=>r.actual==1);return `<tr><td>${D.draft}</td><td class="tm">${esc(t.team)}</td><td>${t.actual}</td><td>${t.after} (${t.pts} pts)</td><td>${esc(t.player)} <span class="mute">${esc(t.pos)}</span></td><td class="tm">${esc(w.team)} <span class="mute" style="font-weight:400">${w.rec}</span></td><td>${w.slot}</td></tr>`}).join('');
+document.getElementById('ones').innerHTML=DATA.map(D=>{const t=D.rows[0],w=D.rows.find(r=>r.actual==1);return `<tr><td>${D.draft}</td><td class="tm">${esc(t.team)}</td><td>${t.actual}</td><td>${t.after} (${t.pts} pts)</td><td>${esc(t.player)} <span class="mute">${esc(t.pos)}</span></td><td>${by(t)}</td><td class="tm">${esc(w.team)} <span class="mute" style="font-weight:400">${w.rec}</span></td><td>${w.slot}</td></tr>`}).join('');
 show(DATA[0].draft);
 }).catch(e=>{document.getElementById('blurb').textContent='Could not load data: '+e});
 </script></main></body></html>

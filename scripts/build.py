@@ -7,6 +7,7 @@ with more post-elimination games, then to the worse record (then weaker schedule
 Data: nflverse (games + draft picks). Usage: python scripts/build.py
 """
 import io, json, urllib.request
+from itertools import permutations
 from collections import defaultdict
 from pathlib import Path
 import pandas as pd, pulp
@@ -21,6 +22,8 @@ picks = picks[picks["round"] == 1]
 LAST = int(picks.season.max()) - 1          # last season whose draft has happened
 FIRST = LAST - 14                           # 15 drafts
 g = g[(g.season>=FIRST)&(g.season<=LAST)].copy()
+PFR={'GNB':'GB','KAN':'KC','LAR':'LA','LVR':'LV','NOR':'NO','NWE':'NE','SDG':'LAC','SFO':'SF','STL':'LA','TAM':'TB','OAK':'LV'}
+PICKER={(r.season,r.pick):PFR.get(r.team,r.team) for r in picks.itertuples()}
 ren={'OAK':'LV','SD':'LAC','STL':'LA'}
 for c in ['home_team','away_team']: g[c]=g[c].replace(ren)
 DIV={'AFC East':['BUF','MIA','NE','NYJ'],'AFC North':['BAL','CIN','CLE','PIT'],'AFC South':['HOU','IND','JAX','TEN'],'AFC West':['DEN','KC','LV','LAC'],
@@ -92,7 +95,20 @@ for season in range(FIRST,LAST+1):
         loser=r.away_team if r.result>0 else r.home_team; winner=r.home_team if r.result>0 else r.away_team
         ex[loser]=rnd[r.game_type]
         if r.game_type=='SB': ex[winner]=5
-    actual=sorted(T2D,key=lambda t:(ex.get(t,0),pct(t),sos(t)))
+    key=lambda t:(ex.get(t,0),round(pct(t),6),round(sos(t),6))
+    actual=sorted(T2D,key=key)
+    # Exact ties (same record and schedule strength) were settled by further tiebreakers or a
+    # coin flip; where the real first round shows the order, use it.
+    i=0
+    while i<len(actual):
+        j=i
+        while j+1<len(actual) and key(actual[j+1])==key(actual[i]): j+=1
+        if j>i:
+            grp=actual[i:j+1]; real=[PICKER.get((season+1,n+1)) for n in range(i,j+1)]
+            fixed=list(max(permutations(grp),key=lambda q:sum(a==b for a,b in zip(q,real))))
+            if sum(a==b for a,b in zip(fixed,real))>sum(a==b for a,b in zip(grp,real)):
+                print('  tie order from real draft:',season+1,grp,'->',fixed); actual[i:j+1]=fixed
+        i=j+1
     aslot={t:i+1 for i,t in enumerate(actual)}
     res={}
     for T in T2D:
@@ -126,7 +142,7 @@ for season in range(FIRST,LAST+1):
     out[season]=dict(teams={t:dict(rec=rec[t],actual=aslot[t],new=nslot[t],playoff=t in playoff,**res.get(t,{})) for t in T2D})
     print(season, 'first pick:', order[0], flush=True)
 
-pk={(r.season,r.pick):(r.pfr_player_name,r.position,r.college) for r in picks.itertuples()}
+pk={(r.season,r.pick):(r.pfr_player_name,r.position,r.college,PFR.get(r.team,r.team)) for r in picks.itertuples()}
 def disp(t,s):
     if t=='LAC' and s<=2016: return 'SD'
     if t=='LV' and s<=2019: return 'OAK'
@@ -136,13 +152,15 @@ def disp(t,s):
 res=[]
 for S in sorted(out,reverse=True):
     t=out[S]['teams']; rows=[]
+    owner={v['actual']:k for k,v in t.items()}   # team that earned each slot before trades
     for k in sorted(t,key=lambda k:t[k]['new']):
         v=t[k]
         if v['playoff']: continue
         p=pk[(S+1,v['new'])]
         rows.append(dict(slot=v['new'],team=disp(k,S),rec='-'.join(map(str,v['rec'] if v['rec'][2] else v['rec'][:2])),actual=v['actual'],
           elimWeek=None if v['tiebreak_only'] else v['elim_week'],gp=v['gp'],after=f"{v['w']}-{v['l']}"+(f"-{v['t']}" if v['t'] else ''),pts=v['pts'],
-          player=p[0],pos=p[1],college=p[2]))
+          player=p[0],pos=p[1],college=p[2],
+          pickedBy=disp(p[3],S),tradedFrom=None if p[3]==owner[v['new']] else disp(owner[v['new']],S)))
     res.append(dict(draft=S+1,season=S,rows=rows))
 dest=Path(__file__).resolve().parent.parent/'data'/'draft.json'
 dest.write_text(json.dumps(res,indent=1)+'\n')

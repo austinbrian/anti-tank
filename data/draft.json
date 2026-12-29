@@ -14,7 +14,9 @@
     "pts": 12,
     "player": "Fernando Mendoza",
     "pos": "QB",
-    "college": "Indiana"
+    "college": "Indiana",
+    "pickedBy": "LV",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -27,7 +29,9 @@
     "pts": 9,
     "player": "David Bailey",
     "pos": "OLB",
-    "college": "Texas Tech"
+    "college": "Texas Tech",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -40,7 +44,9 @@
     "pts": 6,
     "player": "Jeremiyah Love",
     "pos": "RB",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -53,7 +59,9 @@
     "pts": 6,
     "player": "Carnell Tate",
     "pos": "WR",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -66,7 +74,9 @@
     "pts": 6,
     "player": "Arvell Reese",
     "pos": "LB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -79,7 +89,9 @@
     "pts": 6,
     "player": "Mansoor Delane",
     "pos": "CB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "KC",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 7,
@@ -92,7 +104,9 @@
     "pts": 6,
     "player": "Sonny Styles",
     "pos": "LB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -105,7 +119,9 @@
     "pts": 3,
     "player": "Jordyn Tyson",
     "pos": "WR",
-    "college": "Arizona St."
+    "college": "Arizona St.",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -118,7 +134,9 @@
     "pts": 3,
     "player": "Spencer Fano",
     "pos": "OT",
-    "college": "Utah"
+    "college": "Utah",
+    "pickedBy": "CLE",
+    "tradedFrom": "KC"
    },
    {
     "slot": 10,
@@ -131,7 +149,9 @@
     "pts": 3,
     "player": "Francis Mauigoa",
     "pos": "OT",
-    "college": "Miami (FL)"
+    "college": "Miami (FL)",
+    "pickedBy": "NYG",
+    "tradedFrom": "CIN"
    },
    {
     "slot": 11,
@@ -144,7 +164,9 @@
     "pts": 3,
     "player": "Caleb Downs",
     "pos": "S",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "DAL",
+    "tradedFrom": "MIA"
    },
    {
     "slot": 12,
@@ -157,7 +179,9 @@
     "pts": 0,
     "player": "Kadyn Proctor",
     "pos": "OT",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "MIA",
+    "tradedFrom": "DAL"
    },
    {
     "slot": 13,
@@ -170,7 +194,9 @@
     "pts": 0,
     "player": "Ty Simpson",
     "pos": "QB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "LAR",
+    "tradedFrom": "ATL"
    },
    {
     "slot": 14,
@@ -183,7 +209,9 @@
     "pts": 0,
     "player": "Olaivavega Ioane",
     "pos": "OG",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "BAL",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -196,7 +224,9 @@
     "pts": 0,
     "player": "Rueben Bain",
     "pos": "DE",
-    "college": "Miami (FL)"
+    "college": "Miami (FL)",
+    "pickedBy": "TB",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -209,7 +239,9 @@
     "pts": 0,
     "player": "Kenyon Sadiq",
     "pos": "TE",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "NYJ",
+    "tradedFrom": "IND"
    },
    {
     "slot": 17,
@@ -222,7 +254,9 @@
     "pts": 0,
     "player": "Blake Miller",
     "pos": "OT",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -235,7 +269,9 @@
     "pts": 0,
     "player": "Caleb Banks",
     "pos": "DT",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "MIN",
+    "tradedFrom": null
    }
   ]
  },
@@ -254,7 +290,9 @@
     "pts": 6,
     "player": "Cam Ward",
     "pos": "QB",
-    "college": "Miami (FL)"
+    "college": "Miami (FL)",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -267,7 +305,9 @@
     "pts": 6,
     "player": "Travis Hunter",
     "pos": "WR",
-    "college": "Colorado"
+    "college": "Colorado",
+    "pickedBy": "JAX",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 3,
@@ -280,7 +320,9 @@
     "pts": 6,
     "player": "Abdul Carter",
     "pos": "DE",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -293,7 +335,9 @@
     "pts": 6,
     "player": "Will Campbell",
     "pos": "OT",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "NE",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -306,7 +350,9 @@
     "pts": 3,
     "player": "Mason Graham",
     "pos": "DT",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "CLE",
+    "tradedFrom": "JAX"
    },
    {
     "slot": 6,
@@ -319,7 +365,9 @@
     "pts": 3,
     "player": "Ashton Jeanty",
     "pos": "RB",
-    "college": "Boise St."
+    "college": "Boise St.",
+    "pickedBy": "LV",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -332,7 +380,9 @@
     "pts": 3,
     "player": "Armand Membou",
     "pos": "OL",
-    "college": "Missouri"
+    "college": "Missouri",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -345,7 +395,9 @@
     "pts": 3,
     "player": "Tetairoa McMillan",
     "pos": "WR",
-    "college": "Arizona"
+    "college": "Arizona",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -358,7 +410,9 @@
     "pts": 3,
     "player": "Kelvin Banks",
     "pos": "OL",
-    "college": "Texas"
+    "college": "Texas",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -371,7 +425,9 @@
     "pts": 0,
     "player": "Colston Loveland",
     "pos": "TE",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -384,7 +440,9 @@
     "pts": 0,
     "player": "Mykel Williams",
     "pos": "DL",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "SF",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -397,7 +455,9 @@
     "pts": 0,
     "player": "Tyler Booker",
     "pos": "OL",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "DAL",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -410,7 +470,9 @@
     "pts": 0,
     "player": "Kenneth Grant",
     "pos": "DT",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -423,7 +485,9 @@
     "pts": 0,
     "player": "Tyler Warren",
     "pos": "TE",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "IND",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -436,7 +500,9 @@
     "pts": 0,
     "player": "Jalon Walker",
     "pos": "DE",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -449,7 +515,9 @@
     "pts": 0,
     "player": "Walter Nolen",
     "pos": "DT",
-    "college": "Mississippi"
+    "college": "Mississippi",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -462,7 +530,9 @@
     "pts": 0,
     "player": "Shemar Stewart",
     "pos": "DE",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "CIN",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -475,7 +545,9 @@
     "pts": 0,
     "player": "Grey Zabel",
     "pos": "OT",
-    "college": "North Dakota St."
+    "college": "North Dakota St.",
+    "pickedBy": "SEA",
+    "tradedFrom": null
    }
   ]
  },
@@ -494,7 +566,9 @@
     "pts": 3,
     "player": "Caleb Williams",
     "pos": "QB",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "CHI",
+    "tradedFrom": "CAR"
    },
    {
     "slot": 2,
@@ -507,7 +581,9 @@
     "pts": 3,
     "player": "Jayden Daniels",
     "pos": "QB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -520,7 +596,9 @@
     "pts": 3,
     "player": "Drake Maye",
     "pos": "QB",
-    "college": "North Carolina"
+    "college": "North Carolina",
+    "pickedBy": "NE",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -533,7 +611,9 @@
     "pts": 3,
     "player": "Marvin Harrison Jr.",
     "pos": "WR",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -546,7 +626,9 @@
     "pts": 3,
     "player": "Joe Alt",
     "pos": "OL",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "LAC",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -559,7 +641,9 @@
     "pts": 3,
     "player": "Malik Nabers",
     "pos": "WR",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -572,7 +656,9 @@
     "pts": 3,
     "player": "JC Latham",
     "pos": "OL",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -585,7 +671,9 @@
     "pts": 3,
     "player": "Michael Penix",
     "pos": "QB",
-    "college": "Washington"
+    "college": "Washington",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -598,7 +686,9 @@
     "pts": 0,
     "player": "Rome Odunze",
     "pos": "WR",
-    "college": "Washington"
+    "college": "Washington",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -611,7 +701,9 @@
     "pts": 0,
     "player": "J.J. McCarthy",
     "pos": "QB",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "MIN",
+    "tradedFrom": "NYJ"
    },
    {
     "slot": 11,
@@ -624,7 +716,9 @@
     "pts": 0,
     "player": "Olu Fashanu",
     "pos": "OL",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "NYJ",
+    "tradedFrom": "MIN"
    },
    {
     "slot": 12,
@@ -637,7 +731,9 @@
     "pts": 0,
     "player": "Bo Nix",
     "pos": "QB",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "DEN",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -650,7 +746,9 @@
     "pts": 0,
     "player": "Brock Bowers",
     "pos": "TE",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "LV",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -663,7 +761,9 @@
     "pts": 0,
     "player": "Taliese Fuaga",
     "pos": "OL",
-    "college": "Oregon St."
+    "college": "Oregon St.",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -676,7 +776,9 @@
     "pts": 0,
     "player": "Laiatu Latu",
     "pos": "DL",
-    "college": "UCLA"
+    "college": "UCLA",
+    "pickedBy": "IND",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -689,7 +791,9 @@
     "pts": 0,
     "player": "Byron Murphy",
     "pos": "DL",
-    "college": "Texas"
+    "college": "Texas",
+    "pickedBy": "SEA",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -702,7 +806,9 @@
     "pts": 0,
     "player": "Dallas Turner",
     "pos": "LB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "MIN",
+    "tradedFrom": "JAX"
    },
    {
     "slot": 18,
@@ -715,7 +821,9 @@
     "pts": 0,
     "player": "Amarius Mims",
     "pos": "OL",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "CIN",
+    "tradedFrom": null
    }
   ]
  },
@@ -734,7 +842,9 @@
     "pts": 6,
     "player": "Bryce Young",
     "pos": "QB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "CAR",
+    "tradedFrom": "CHI"
    },
    {
     "slot": 2,
@@ -747,7 +857,9 @@
     "pts": 3,
     "player": "C.J. Stroud",
     "pos": "QB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "HOU",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -760,7 +872,9 @@
     "pts": 3,
     "player": "Will Anderson",
     "pos": "LB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "HOU",
+    "tradedFrom": "ARI"
    },
    {
     "slot": 4,
@@ -773,7 +887,9 @@
     "pts": 3,
     "player": "Anthony Richardson",
     "pos": "QB",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "IND",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -786,7 +902,9 @@
     "pts": 3,
     "player": "Devon Witherspoon",
     "pos": "DB",
-    "college": "Illinois"
+    "college": "Illinois",
+    "pickedBy": "SEA",
+    "tradedFrom": "DEN"
    },
    {
     "slot": 6,
@@ -799,7 +917,9 @@
     "pts": 0,
     "player": "Paris Johnson",
     "pos": "OL",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "ARI",
+    "tradedFrom": "LAR"
    },
    {
     "slot": 7,
@@ -812,7 +932,9 @@
     "pts": 0,
     "player": "Tyree Wilson",
     "pos": "OLB",
-    "college": "Texas Tech"
+    "college": "Texas Tech",
+    "pickedBy": "LV",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -825,7 +947,9 @@
     "pts": 0,
     "player": "Bijan Robinson",
     "pos": "RB",
-    "college": "Texas"
+    "college": "Texas",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -838,7 +962,9 @@
     "pts": 0,
     "player": "Jalen Carter",
     "pos": "DL",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "PHI",
+    "tradedFrom": "CAR"
    },
    {
     "slot": 10,
@@ -851,7 +977,9 @@
     "pts": 0,
     "player": "Darnell Wright",
     "pos": "OL",
-    "college": "Tennessee"
+    "college": "Tennessee",
+    "pickedBy": "CHI",
+    "tradedFrom": "NO"
    },
    {
     "slot": 11,
@@ -864,7 +992,9 @@
     "pts": 0,
     "player": "Peter Skoronski",
     "pos": "OL",
-    "college": "Northwestern"
+    "college": "Northwestern",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -877,7 +1007,9 @@
     "pts": 0,
     "player": "Jahmyr Gibbs",
     "pos": "RB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "DET",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 13,
@@ -890,7 +1022,9 @@
     "pts": 0,
     "player": "Lukas Van Ness",
     "pos": "DL",
-    "college": "Iowa"
+    "college": "Iowa",
+    "pickedBy": "GB",
+    "tradedFrom": "NYJ"
    },
    {
     "slot": 14,
@@ -903,7 +1037,9 @@
     "pts": 0,
     "player": "Broderick Jones",
     "pos": "OL",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "PIT",
+    "tradedFrom": "NE"
    },
    {
     "slot": 15,
@@ -916,7 +1052,9 @@
     "pts": 0,
     "player": "Will McDonald",
     "pos": "DE",
-    "college": "Iowa St."
+    "college": "Iowa St.",
+    "pickedBy": "NYJ",
+    "tradedFrom": "GB"
    },
    {
     "slot": 16,
@@ -929,7 +1067,9 @@
     "pts": 0,
     "player": "Emmanuel Forbes",
     "pos": "CB",
-    "college": "Mississippi St."
+    "college": "Mississippi St.",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -942,7 +1082,9 @@
     "pts": 0,
     "player": "Christian Gonzalez",
     "pos": "DB",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "NE",
+    "tradedFrom": "PIT"
    },
    {
     "slot": 18,
@@ -955,7 +1097,9 @@
     "pts": 0,
     "player": "Jack Campbell",
     "pos": "LB",
-    "college": "Iowa"
+    "college": "Iowa",
+    "pickedBy": "DET",
+    "tradedFrom": null
    }
   ]
  },
@@ -974,7 +1118,9 @@
     "pts": 6,
     "player": "Travon Walker",
     "pos": "DE",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -987,7 +1133,9 @@
     "pts": 6,
     "player": "Aidan Hutchinson",
     "pos": "DE",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -1000,7 +1148,9 @@
     "pts": 6,
     "player": "Derek Stingley Jr.",
     "pos": "CB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "HOU",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -1013,7 +1163,9 @@
     "pts": 3,
     "player": "Sauce Gardner",
     "pos": "CB",
-    "college": "Cincinnati"
+    "college": "Cincinnati",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -1026,7 +1178,9 @@
     "pts": 3,
     "player": "Kayvon Thibodeaux",
     "pos": "DE",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -1039,7 +1193,9 @@
     "pts": 3,
     "player": "Ikem Ekwonu",
     "pos": "T",
-    "college": "North Carolina St."
+    "college": "North Carolina St.",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -1052,7 +1208,9 @@
     "pts": 3,
     "player": "Evan Neal",
     "pos": "OL",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "NYG",
+    "tradedFrom": "CHI"
    },
    {
     "slot": 8,
@@ -1065,7 +1223,9 @@
     "pts": 3,
     "player": "Drake London",
     "pos": "WR",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -1078,7 +1238,9 @@
     "pts": 3,
     "player": "Charles Cross",
     "pos": "OL",
-    "college": "Mississippi St."
+    "college": "Mississippi St.",
+    "pickedBy": "SEA",
+    "tradedFrom": "DEN"
    },
    {
     "slot": 10,
@@ -1091,7 +1253,9 @@
     "pts": 0,
     "player": "Garrett Wilson",
     "pos": "WR",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "NYJ",
+    "tradedFrom": "SEA"
    },
    {
     "slot": 11,
@@ -1104,7 +1268,9 @@
     "pts": 0,
     "player": "Chris Olave",
     "pos": "WR",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "NO",
+    "tradedFrom": "WAS"
    },
    {
     "slot": 12,
@@ -1117,7 +1283,9 @@
     "pts": 0,
     "player": "Jameson Williams",
     "pos": "WR",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "DET",
+    "tradedFrom": "MIN"
    },
    {
     "slot": 13,
@@ -1130,7 +1298,9 @@
     "pts": 0,
     "player": "Jordan Davis",
     "pos": "DT",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "PHI",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 14,
@@ -1143,7 +1313,9 @@
     "pts": 0,
     "player": "Kyle Hamilton",
     "pos": "S",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "BAL",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -1156,7 +1328,9 @@
     "pts": 0,
     "player": "Kenyon Green",
     "pos": "OL",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "HOU",
+    "tradedFrom": "MIA"
    },
    {
     "slot": 16,
@@ -1169,7 +1343,9 @@
     "pts": 0,
     "player": "Jahan Dotson",
     "pos": "WR",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "WAS",
+    "tradedFrom": "IND"
    },
    {
     "slot": 17,
@@ -1182,7 +1358,9 @@
     "pts": 0,
     "player": "Zion Johnson",
     "pos": "G",
-    "college": "Boston Col."
+    "college": "Boston Col.",
+    "pickedBy": "LAC",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -1195,7 +1373,9 @@
     "pts": 0,
     "player": "Treylon Burks",
     "pos": "WR",
-    "college": "Arkansas"
+    "college": "Arkansas",
+    "pickedBy": "TEN",
+    "tradedFrom": "NO"
    }
   ]
  },
@@ -1214,7 +1394,9 @@
     "pts": 12,
     "player": "Trevor Lawrence",
     "pos": "QB",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -1227,7 +1409,9 @@
     "pts": 6,
     "player": "Zach Wilson",
     "pos": "QB",
-    "college": "BYU"
+    "college": "BYU",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -1240,7 +1424,9 @@
     "pts": 6,
     "player": "Trey Lance",
     "pos": "QB",
-    "college": "North Dakota St."
+    "college": "North Dakota St.",
+    "pickedBy": "SF",
+    "tradedFrom": "HOU"
    },
    {
     "slot": 4,
@@ -1253,7 +1439,9 @@
     "pts": 3,
     "player": "Kyle Pitts",
     "pos": "TE",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -1266,7 +1454,9 @@
     "pts": 3,
     "player": "Ja'Marr Chase",
     "pos": "WR",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "CIN",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -1279,7 +1469,9 @@
     "pts": 3,
     "player": "Jaylen Waddle",
     "pos": "WR",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "MIA",
+    "tradedFrom": "PHI"
    },
    {
     "slot": 7,
@@ -1292,7 +1484,9 @@
     "pts": 3,
     "player": "Penei Sewell",
     "pos": "OL",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -1305,7 +1499,9 @@
     "pts": 3,
     "player": "Jaycee Horn",
     "pos": "DB",
-    "college": "South Carolina"
+    "college": "South Carolina",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -1318,7 +1514,9 @@
     "pts": 0,
     "player": "Patrick Surtain II",
     "pos": "DB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "DEN",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -1331,7 +1529,9 @@
     "pts": 0,
     "player": "DeVonta Smith",
     "pos": "WR",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "PHI",
+    "tradedFrom": "DAL"
    },
    {
     "slot": 11,
@@ -1344,7 +1544,9 @@
     "pts": 0,
     "player": "Justin Fields",
     "pos": "QB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "CHI",
+    "tradedFrom": "NYG"
    },
    {
     "slot": 12,
@@ -1357,7 +1559,9 @@
     "pts": 0,
     "player": "Micah Parsons",
     "pos": "LB",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "DAL",
+    "tradedFrom": "SF"
    },
    {
     "slot": 13,
@@ -1370,7 +1574,9 @@
     "pts": 0,
     "player": "Rashawn Slater",
     "pos": "OL",
-    "college": "Northwestern"
+    "college": "Northwestern",
+    "pickedBy": "LAC",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -1383,7 +1589,9 @@
     "pts": 0,
     "player": "Alijah Vera-Tucker",
     "pos": "OL",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "NYJ",
+    "tradedFrom": "MIN"
    },
    {
     "slot": 15,
@@ -1396,7 +1604,9 @@
     "pts": 0,
     "player": "Mac Jones",
     "pos": "QB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "NE",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -1409,7 +1619,9 @@
     "pts": 0,
     "player": "Zaven Collins",
     "pos": "LB",
-    "college": "Tulsa"
+    "college": "Tulsa",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -1422,7 +1634,9 @@
     "pts": 0,
     "player": "Alex Leatherwood",
     "pos": "OL",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "LV",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -1435,7 +1649,9 @@
     "pts": 0,
     "player": "Jaelan Phillips",
     "pos": "DL",
-    "college": "Miami (FL)"
+    "college": "Miami (FL)",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    }
   ]
  },
@@ -1454,7 +1670,9 @@
     "pts": 12,
     "player": "Joe Burrow",
     "pos": "QB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "CIN",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -1467,7 +1685,9 @@
     "pts": 6,
     "player": "Chase Young",
     "pos": "DE",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -1480,7 +1700,9 @@
     "pts": 6,
     "player": "Jeff Okudah",
     "pos": "CB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -1493,7 +1715,9 @@
     "pts": 6,
     "player": "Andrew Thomas",
     "pos": "T",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -1506,7 +1730,9 @@
     "pts": 6,
     "player": "Tua Tagovailoa",
     "pos": "QB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -1519,7 +1745,9 @@
     "pts": 6,
     "player": "Justin Herbert",
     "pos": "QB",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "LAC",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -1532,7 +1760,9 @@
     "pts": 6,
     "player": "Derrick Brown",
     "pos": "DT",
-    "college": "Auburn"
+    "college": "Auburn",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -1545,7 +1775,9 @@
     "pts": 6,
     "player": "Isaiah Simmons",
     "pos": "LB",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -1558,7 +1790,9 @@
     "pts": 3,
     "player": "C.J. Henderson",
     "pos": "CB",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -1571,7 +1805,9 @@
     "pts": 3,
     "player": "Jedrick Wills Jr.",
     "pos": "T",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "CLE",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -1584,7 +1820,9 @@
     "pts": 0,
     "player": "Mekhi Becton",
     "pos": "T",
-    "college": "Louisville"
+    "college": "Louisville",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -1597,7 +1835,9 @@
     "pts": 0,
     "player": "Henry Ruggs III",
     "pos": "WR",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "OAK",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -1610,7 +1850,9 @@
     "pts": 0,
     "player": "Tristan Wirfs",
     "pos": "T",
-    "college": "Iowa"
+    "college": "Iowa",
+    "pickedBy": "TB",
+    "tradedFrom": "IND"
    },
    {
     "slot": 14,
@@ -1623,7 +1865,9 @@
     "pts": 0,
     "player": "Javon Kinlaw",
     "pos": "DT",
-    "college": "South Carolina"
+    "college": "South Carolina",
+    "pickedBy": "SF",
+    "tradedFrom": "TB"
    },
    {
     "slot": 15,
@@ -1636,7 +1880,9 @@
     "pts": 0,
     "player": "Jerry Jeudy",
     "pos": "WR",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "DEN",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -1649,7 +1895,9 @@
     "pts": 0,
     "player": "AJ Terrell",
     "pos": "CB",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -1662,7 +1910,9 @@
     "pts": 0,
     "player": "CeeDee Lamb",
     "pos": "WR",
-    "college": "Oklahoma"
+    "college": "Oklahoma",
+    "pickedBy": "DAL",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -1675,7 +1925,9 @@
     "pts": 0,
     "player": "Austin Jackson",
     "pos": "T",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "MIA",
+    "tradedFrom": "PIT"
    },
    {
     "slot": 19,
@@ -1688,7 +1940,9 @@
     "pts": 0,
     "player": "Damon Arnette",
     "pos": "CB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "OAK",
+    "tradedFrom": "CHI"
    },
    {
     "slot": 20,
@@ -1701,7 +1955,9 @@
     "pts": 0,
     "player": "K'Lavon Chaisson",
     "pos": "DE",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "JAX",
+    "tradedFrom": "LAR"
    }
   ]
  },
@@ -1720,7 +1976,9 @@
     "pts": 6,
     "player": "Kyler Murray",
     "pos": "QB",
-    "college": "Oklahoma"
+    "college": "Oklahoma",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -1733,7 +1991,9 @@
     "pts": 6,
     "player": "Nick Bosa",
     "pos": "DE",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "SF",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -1746,7 +2006,9 @@
     "pts": 6,
     "player": "Quinnen Williams",
     "pos": "DT",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -1759,7 +2021,9 @@
     "pts": 6,
     "player": "Clelin Ferrell",
     "pos": "DE",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "OAK",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -1772,7 +2036,9 @@
     "pts": 3,
     "player": "Devin White",
     "pos": "LB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "TB",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -1785,7 +2051,9 @@
     "pts": 3,
     "player": "Daniel Jones",
     "pos": "QB",
-    "college": "Duke"
+    "college": "Duke",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -1798,7 +2066,9 @@
     "pts": 3,
     "player": "Josh Hines-Allen",
     "pos": "LB",
-    "college": "Kentucky"
+    "college": "Kentucky",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -1811,7 +2081,9 @@
     "pts": 3,
     "player": "T.J. Hockenson",
     "pos": "TE",
-    "college": "Iowa"
+    "college": "Iowa",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -1824,7 +2096,9 @@
     "pts": 0,
     "player": "Ed Oliver",
     "pos": "DT",
-    "college": "Houston"
+    "college": "Houston",
+    "pickedBy": "BUF",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -1837,7 +2111,9 @@
     "pts": 0,
     "player": "Devin Bush Jr.",
     "pos": "LB",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "PIT",
+    "tradedFrom": "DEN"
    },
    {
     "slot": 11,
@@ -1850,7 +2126,9 @@
     "pts": 0,
     "player": "Jonah Williams",
     "pos": "G",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "CIN",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -1863,7 +2141,9 @@
     "pts": 0,
     "player": "Rashan Gary",
     "pos": "LB",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "GB",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -1876,7 +2156,9 @@
     "pts": 0,
     "player": "Christian Wilkins",
     "pos": "DT",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -1889,7 +2171,9 @@
     "pts": 0,
     "player": "Chris Lindstrom",
     "pos": "G",
-    "college": "Boston Col."
+    "college": "Boston Col.",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -1902,7 +2186,9 @@
     "pts": 0,
     "player": "Dwayne Haskins",
     "pos": "QB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -1915,7 +2201,9 @@
     "pts": 0,
     "player": "Brian Burns",
     "pos": "DE",
-    "college": "Florida St."
+    "college": "Florida St.",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -1928,7 +2216,9 @@
     "pts": 0,
     "player": "Dexter Lawrence",
     "pos": "DT",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "NYG",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 18,
@@ -1941,7 +2231,9 @@
     "pts": 0,
     "player": "Garrett Bradbury",
     "pos": "C",
-    "college": "North Carolina St."
+    "college": "North Carolina St.",
+    "pickedBy": "MIN",
+    "tradedFrom": null
    },
    {
     "slot": 19,
@@ -1954,7 +2246,9 @@
     "pts": 0,
     "player": "Jeffery Simmons",
     "pos": "DT",
-    "college": "Mississippi St."
+    "college": "Mississippi St.",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -1967,7 +2261,9 @@
     "pts": 0,
     "player": "Noah Fant",
     "pos": "TE",
-    "college": "Iowa"
+    "college": "Iowa",
+    "pickedBy": "DEN",
+    "tradedFrom": "PIT"
    }
   ]
  },
@@ -1979,14 +2275,16 @@
     "slot": 1,
     "team": "SF",
     "rec": "6-10",
-    "actual": 10,
+    "actual": 9,
     "elimWeek": 12,
     "gp": 5,
     "after": "5-0",
     "pts": 15,
     "player": "Baker Mayfield",
     "pos": "QB",
-    "college": "Oklahoma"
+    "college": "Oklahoma",
+    "pickedBy": "CLE",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -1999,7 +2297,9 @@
     "pts": 6,
     "player": "Saquon Barkley",
     "pos": "RB",
-    "college": "Penn St."
+    "college": "Penn St.",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -2012,7 +2312,9 @@
     "pts": 6,
     "player": "Sam Darnold",
     "pos": "QB",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "NYJ",
+    "tradedFrom": "IND"
    },
    {
     "slot": 4,
@@ -2025,7 +2327,9 @@
     "pts": 6,
     "player": "Denzel Ward",
     "pos": "CB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "CLE",
+    "tradedFrom": "HOU"
    },
    {
     "slot": 5,
@@ -2038,7 +2342,9 @@
     "pts": 3,
     "player": "Bradley Chubb",
     "pos": "DE",
-    "college": "North Carolina St."
+    "college": "North Carolina St.",
+    "pickedBy": "DEN",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -2051,7 +2357,9 @@
     "pts": 3,
     "player": "Quenton Nelson",
     "pos": "G",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "IND",
+    "tradedFrom": "NYJ"
    },
    {
     "slot": 7,
@@ -2064,7 +2372,9 @@
     "pts": 3,
     "player": "Josh Allen",
     "pos": "QB",
-    "college": "Wyoming"
+    "college": "Wyoming",
+    "pickedBy": "BUF",
+    "tradedFrom": "TB"
    },
    {
     "slot": 8,
@@ -2077,7 +2387,9 @@
     "pts": 3,
     "player": "Roquan Smith",
     "pos": "ILB",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -2090,7 +2402,9 @@
     "pts": 3,
     "player": "Mike McGlinchey",
     "pos": "T",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "SF",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -2103,7 +2417,9 @@
     "pts": 0,
     "player": "Josh Rosen",
     "pos": "QB",
-    "college": "UCLA"
+    "college": "UCLA",
+    "pickedBy": "ARI",
+    "tradedFrom": "OAK"
    },
    {
     "slot": 11,
@@ -2116,7 +2432,9 @@
     "pts": 0,
     "player": "Minkah Fitzpatrick",
     "pos": "S",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -2129,20 +2447,24 @@
     "pts": 0,
     "player": "Vita Vea",
     "pos": "DT",
-    "college": "Washington"
+    "college": "Washington",
+    "pickedBy": "TB",
+    "tradedFrom": "CIN"
    },
    {
     "slot": 13,
     "team": "OAK",
     "rec": "6-10",
-    "actual": 9,
+    "actual": 10,
     "elimWeek": 16,
     "gp": 1,
     "after": "0-1",
     "pts": 0,
     "player": "Daron Payne",
     "pos": "DT",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -2155,7 +2477,9 @@
     "pts": 0,
     "player": "Marcus Davenport",
     "pos": "DE",
-    "college": "Texas-San Antonio"
+    "college": "Texas-San Antonio",
+    "pickedBy": "NO",
+    "tradedFrom": "GB"
    },
    {
     "slot": 15,
@@ -2168,7 +2492,9 @@
     "pts": 0,
     "player": "Kolton Miller",
     "pos": "T",
-    "college": "UCLA"
+    "college": "UCLA",
+    "pickedBy": "OAK",
+    "tradedFrom": "ARI"
    },
    {
     "slot": 16,
@@ -2181,7 +2507,9 @@
     "pts": 0,
     "player": "Tremaine Edmunds",
     "pos": "ILB",
-    "college": "Virginia Tech"
+    "college": "Virginia Tech",
+    "pickedBy": "BUF",
+    "tradedFrom": "BAL"
    },
    {
     "slot": 17,
@@ -2194,7 +2522,9 @@
     "pts": 0,
     "player": "Derwin James",
     "pos": "S",
-    "college": "Florida St."
+    "college": "Florida St.",
+    "pickedBy": "LAC",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -2207,7 +2537,9 @@
     "pts": 0,
     "player": "Jaire Alexander",
     "pos": "CB",
-    "college": "Louisville"
+    "college": "Louisville",
+    "pickedBy": "GB",
+    "tradedFrom": "SEA"
    },
    {
     "slot": 19,
@@ -2220,7 +2552,9 @@
     "pts": 0,
     "player": "Leighton Vander Esch",
     "pos": "OLB",
-    "college": "Boise St."
+    "college": "Boise St.",
+    "pickedBy": "DAL",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -2233,7 +2567,9 @@
     "pts": 0,
     "player": "Frank Ragnow",
     "pos": "C",
-    "college": "Arkansas"
+    "college": "Arkansas",
+    "pickedBy": "DET",
+    "tradedFrom": null
    }
   ]
  },
@@ -2252,7 +2588,9 @@
     "pts": 6,
     "player": "Myles Garrett",
     "pos": "DE",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "CLE",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -2265,7 +2603,9 @@
     "pts": 6,
     "player": "Mitchell Trubisky",
     "pos": "QB",
-    "college": "North Carolina"
+    "college": "North Carolina",
+    "pickedBy": "CHI",
+    "tradedFrom": "SF"
    },
    {
     "slot": 3,
@@ -2278,7 +2618,9 @@
     "pts": 6,
     "player": "Solomon Thomas",
     "pos": "DE",
-    "college": "Stanford"
+    "college": "Stanford",
+    "pickedBy": "SF",
+    "tradedFrom": "CHI"
    },
    {
     "slot": 4,
@@ -2291,7 +2633,9 @@
     "pts": 3,
     "player": "Leonard Fournette",
     "pos": "RB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -2304,7 +2648,9 @@
     "pts": 3,
     "player": "Corey Davis",
     "pos": "WR",
-    "college": "Western Michigan"
+    "college": "Western Michigan",
+    "pickedBy": "TEN",
+    "tradedFrom": "LAR"
    },
    {
     "slot": 6,
@@ -2317,7 +2663,9 @@
     "pts": 3,
     "player": "Jamal Adams",
     "pos": "S",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -2330,11 +2678,13 @@
     "pts": 3,
     "player": "Mike Williams",
     "pos": "WR",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "SD",
+    "tradedFrom": null
    },
    {
     "slot": 8,
-    "team": "IND",
+    "team": "MIN",
     "rec": "8-8",
     "actual": 14,
     "elimWeek": 16,
@@ -2343,11 +2693,13 @@
     "pts": 3,
     "player": "Christian McCaffrey",
     "pos": "RB",
-    "college": "Stanford"
+    "college": "Stanford",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 9,
-    "team": "MIN",
+    "team": "IND",
     "rec": "8-8",
     "actual": 15,
     "elimWeek": 16,
@@ -2356,7 +2708,9 @@
     "pts": 3,
     "player": "John Ross",
     "pos": "WR",
-    "college": "Washington"
+    "college": "Washington",
+    "pickedBy": "CIN",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -2369,7 +2723,9 @@
     "pts": 3,
     "player": "Patrick Mahomes",
     "pos": "QB",
-    "college": "Texas Tech"
+    "college": "Texas Tech",
+    "pickedBy": "KC",
+    "tradedFrom": "BUF"
    },
    {
     "slot": 11,
@@ -2382,7 +2738,9 @@
     "pts": 0,
     "player": "Marshon Lattimore",
     "pos": "CB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -2395,7 +2753,9 @@
     "pts": 0,
     "player": "Deshaun Watson",
     "pos": "QB",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "HOU",
+    "tradedFrom": "PHI"
    },
    {
     "slot": 13,
@@ -2408,7 +2768,9 @@
     "pts": 0,
     "player": "Haason Reddick",
     "pos": "LB",
-    "college": "Temple"
+    "college": "Temple",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -2421,7 +2783,9 @@
     "pts": 0,
     "player": "Derek Barnett",
     "pos": "DE",
-    "college": "Tennessee"
+    "college": "Tennessee",
+    "pickedBy": "PHI",
+    "tradedFrom": "MIN"
    },
    {
     "slot": 15,
@@ -2434,7 +2798,9 @@
     "pts": 0,
     "player": "Malik Hooker",
     "pos": "S",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "IND",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -2447,7 +2813,9 @@
     "pts": 0,
     "player": "Marlon Humphrey",
     "pos": "CB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "BAL",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -2460,7 +2828,9 @@
     "pts": 0,
     "player": "Jonathan Allen",
     "pos": "DE",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -2473,7 +2843,9 @@
     "pts": 0,
     "player": "Adoree' Jackson",
     "pos": "CB",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 19,
@@ -2486,7 +2858,9 @@
     "pts": 0,
     "player": "O.J. Howard",
     "pos": "TE",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "TB",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -2499,7 +2873,9 @@
     "pts": 0,
     "player": "Garett Bolles",
     "pos": "T",
-    "college": "Utah"
+    "college": "Utah",
+    "pickedBy": "DEN",
+    "tradedFrom": null
    }
   ]
  },
@@ -2518,7 +2894,9 @@
     "pts": 9,
     "player": "Jared Goff",
     "pos": "QB",
-    "college": "California"
+    "college": "California",
+    "pickedBy": "STL",
+    "tradedFrom": "TEN"
    },
    {
     "slot": 2,
@@ -2531,7 +2909,9 @@
     "pts": 6,
     "player": "Carson Wentz",
     "pos": "QB",
-    "college": "North Dakota St."
+    "college": "North Dakota St.",
+    "pickedBy": "PHI",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 3,
@@ -2544,7 +2924,9 @@
     "pts": 6,
     "player": "Joey Bosa",
     "pos": "DE",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "SD",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -2557,7 +2939,9 @@
     "pts": 3,
     "player": "Ezekiel Elliott",
     "pos": "RB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "DAL",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -2570,7 +2954,9 @@
     "pts": 3,
     "player": "Jalen Ramsey",
     "pos": "CB",
-    "college": "Florida St."
+    "college": "Florida St.",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -2583,7 +2969,9 @@
     "pts": 3,
     "player": "Ronnie Stanley",
     "pos": "T",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "BAL",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -2596,7 +2984,9 @@
     "pts": 3,
     "player": "DeForest Buckner",
     "pos": "DE",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "SF",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -2609,7 +2999,9 @@
     "pts": 3,
     "player": "Jack Conklin",
     "pos": "T",
-    "college": "Michigan St."
+    "college": "Michigan St.",
+    "pickedBy": "TEN",
+    "tradedFrom": "MIA"
    },
    {
     "slot": 9,
@@ -2622,7 +3014,9 @@
     "pts": 3,
     "player": "Leonard Floyd",
     "pos": "OLB",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "CHI",
+    "tradedFrom": "TB"
    },
    {
     "slot": 10,
@@ -2635,7 +3029,9 @@
     "pts": 3,
     "player": "Eli Apple",
     "pos": "CB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -2648,7 +3044,9 @@
     "pts": 3,
     "player": "Vernon Hargreaves III",
     "pos": "CB",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "TB",
+    "tradedFrom": "CHI"
    },
    {
     "slot": 12,
@@ -2661,7 +3059,9 @@
     "pts": 3,
     "player": "Sheldon Rankins",
     "pos": "DT",
-    "college": "Louisville"
+    "college": "Louisville",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -2674,7 +3074,9 @@
     "pts": 0,
     "player": "Laremy Tunsil",
     "pos": "T",
-    "college": "Mississippi"
+    "college": "Mississippi",
+    "pickedBy": "MIA",
+    "tradedFrom": "PHI"
    },
    {
     "slot": 14,
@@ -2687,7 +3089,9 @@
     "pts": 0,
     "player": "Karl Joseph",
     "pos": "S",
-    "college": "West Virginia"
+    "college": "West Virginia",
+    "pickedBy": "OAK",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -2700,7 +3104,9 @@
     "pts": 0,
     "player": "Corey Coleman",
     "pos": "WR",
-    "college": "Baylor"
+    "college": "Baylor",
+    "pickedBy": "CLE",
+    "tradedFrom": "STL"
    },
    {
     "slot": 16,
@@ -2713,7 +3119,9 @@
     "pts": 0,
     "player": "Taylor Decker",
     "pos": "T",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -2726,7 +3134,9 @@
     "pts": 0,
     "player": "Keanu Neal",
     "pos": "S",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -2739,7 +3149,9 @@
     "pts": 0,
     "player": "Ryan Kelly",
     "pos": "C",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "IND",
+    "tradedFrom": null
    },
    {
     "slot": 19,
@@ -2752,7 +3164,9 @@
     "pts": 0,
     "player": "Shaq Lawson",
     "pos": "DE",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "BUF",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -2765,7 +3179,9 @@
     "pts": 0,
     "player": "Darron Lee",
     "pos": "OLB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    }
   ]
  },
@@ -2784,7 +3200,9 @@
     "pts": 9,
     "player": "Jameis Winston",
     "pos": "QB",
-    "college": "Florida St."
+    "college": "Florida St.",
+    "pickedBy": "TB",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -2797,7 +3215,9 @@
     "pts": 9,
     "player": "Marcus Mariota",
     "pos": "QB",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -2810,7 +3230,9 @@
     "pts": 6,
     "player": "Dante Fowler",
     "pos": "OLB",
-    "college": "Florida"
+    "college": "Florida",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -2823,7 +3245,9 @@
     "pts": 6,
     "player": "Amari Cooper",
     "pos": "WR",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "OAK",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -2836,7 +3260,9 @@
     "pts": 3,
     "player": "Brandon Scherff",
     "pos": "T",
-    "college": "Iowa"
+    "college": "Iowa",
+    "pickedBy": "WAS",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -2849,7 +3275,9 @@
     "pts": 3,
     "player": "Leonard Williams",
     "pos": "DE",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -2862,7 +3290,9 @@
     "pts": 3,
     "player": "Kevin White",
     "pos": "WR",
-    "college": "West Virginia"
+    "college": "West Virginia",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -2875,7 +3305,9 @@
     "pts": 3,
     "player": "Vic Beasley",
     "pos": "OLB",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -2888,7 +3320,9 @@
     "pts": 0,
     "player": "Ereck Flowers",
     "pos": "T",
-    "college": "Miami (FL)"
+    "college": "Miami (FL)",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -2901,7 +3335,9 @@
     "pts": 0,
     "player": "Todd Gurley",
     "pos": "RB",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "STL",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -2914,7 +3350,9 @@
     "pts": 0,
     "player": "Trae Waynes",
     "pos": "CB",
-    "college": "Michigan St."
+    "college": "Michigan St.",
+    "pickedBy": "MIN",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -2927,7 +3365,9 @@
     "pts": 0,
     "player": "Danny Shelton",
     "pos": "NT",
-    "college": "Washington"
+    "college": "Washington",
+    "pickedBy": "CLE",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -2940,7 +3380,9 @@
     "pts": 0,
     "player": "Andrus Peat",
     "pos": "T",
-    "college": "Stanford"
+    "college": "Stanford",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -2953,7 +3395,9 @@
     "pts": 0,
     "player": "DeVante Parker",
     "pos": "WR",
-    "college": "Louisville"
+    "college": "Louisville",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -2966,7 +3410,9 @@
     "pts": 0,
     "player": "Melvin Gordon",
     "pos": "RB",
-    "college": "Wisconsin"
+    "college": "Wisconsin",
+    "pickedBy": "SD",
+    "tradedFrom": "SF"
    },
    {
     "slot": 16,
@@ -2979,7 +3425,9 @@
     "pts": 0,
     "player": "Kevin Johnson",
     "pos": "CB",
-    "college": "Wake Forest"
+    "college": "Wake Forest",
+    "pickedBy": "HOU",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -2992,11 +3440,13 @@
     "pts": 0,
     "player": "Arik Armstead",
     "pos": "DT",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "SF",
+    "tradedFrom": "SD"
    },
    {
     "slot": 18,
-    "team": "KC",
+    "team": "SD",
     "rec": "9-7",
     "actual": 17,
     "elimWeek": 17,
@@ -3005,11 +3455,13 @@
     "pts": 0,
     "player": "Marcus Peters",
     "pos": "CB",
-    "college": "Washington"
+    "college": "Washington",
+    "pickedBy": "KC",
+    "tradedFrom": null
    },
    {
     "slot": 19,
-    "team": "SD",
+    "team": "KC",
     "rec": "9-7",
     "actual": 18,
     "elimWeek": 17,
@@ -3018,7 +3470,9 @@
     "pts": 0,
     "player": "Cameron Erving",
     "pos": "C",
-    "college": "Florida St."
+    "college": "Florida St.",
+    "pickedBy": "CLE",
+    "tradedFrom": "BUF"
    },
    {
     "slot": 20,
@@ -3031,7 +3485,9 @@
     "pts": 0,
     "player": "Nelson Agholor",
     "pos": "WR",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "PHI",
+    "tradedFrom": null
    }
   ]
  },
@@ -3050,7 +3506,9 @@
     "pts": 6,
     "player": "Jadeveon Clowney",
     "pos": "DE",
-    "college": "South Carolina"
+    "college": "South Carolina",
+    "pickedBy": "HOU",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -3063,7 +3521,9 @@
     "pts": 6,
     "player": "Greg Robinson",
     "pos": "T",
-    "college": "Auburn"
+    "college": "Auburn",
+    "pickedBy": "STL",
+    "tradedFrom": "WAS"
    },
    {
     "slot": 3,
@@ -3076,7 +3536,9 @@
     "pts": 6,
     "player": "Blake Bortles",
     "pos": "QB",
-    "college": "Central Florida"
+    "college": "Central Florida",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 4,
@@ -3089,7 +3551,9 @@
     "pts": 6,
     "player": "Sammy Watkins",
     "pos": "WR",
-    "college": "Clemson"
+    "college": "Clemson",
+    "pickedBy": "BUF",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 5,
@@ -3102,7 +3566,9 @@
     "pts": 6,
     "player": "Khalil Mack",
     "pos": "LB",
-    "college": "Buffalo"
+    "college": "Buffalo",
+    "pickedBy": "OAK",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -3115,7 +3581,9 @@
     "pts": 3,
     "player": "Jake Matthews",
     "pos": "T",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "ATL",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -3128,7 +3596,9 @@
     "pts": 3,
     "player": "Mike Evans",
     "pos": "WR",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "TB",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -3141,7 +3611,9 @@
     "pts": 0,
     "player": "Justin Gilbert",
     "pos": "DB",
-    "college": "Oklahoma St."
+    "college": "Oklahoma St.",
+    "pickedBy": "CLE",
+    "tradedFrom": "MIN"
    },
    {
     "slot": 9,
@@ -3154,7 +3626,9 @@
     "pts": 0,
     "player": "Anthony Barr",
     "pos": "LB",
-    "college": "UCLA"
+    "college": "UCLA",
+    "pickedBy": "MIN",
+    "tradedFrom": "BUF"
    },
    {
     "slot": 10,
@@ -3167,7 +3641,9 @@
     "pts": 0,
     "player": "Eric Ebron",
     "pos": "TE",
-    "college": "North Carolina"
+    "college": "North Carolina",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -3180,7 +3656,9 @@
     "pts": 0,
     "player": "Taylor Lewan",
     "pos": "T",
-    "college": "Michigan"
+    "college": "Michigan",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -3193,7 +3671,9 @@
     "pts": 0,
     "player": "Odell Beckham Jr.",
     "pos": "WR",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 13,
@@ -3206,7 +3686,9 @@
     "pts": 0,
     "player": "Aaron Donald",
     "pos": "DT",
-    "college": "Pittsburgh"
+    "college": "Pittsburgh",
+    "pickedBy": "STL",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -3219,7 +3701,9 @@
     "pts": 0,
     "player": "Kyle Fuller",
     "pos": "DB",
-    "college": "Virginia Tech"
+    "college": "Virginia Tech",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -3232,11 +3716,13 @@
     "pts": 0,
     "player": "Ryan Shazier",
     "pos": "LB",
-    "college": "Ohio St."
+    "college": "Ohio St.",
+    "pickedBy": "PIT",
+    "tradedFrom": null
    },
    {
     "slot": 16,
-    "team": "BAL",
+    "team": "DAL",
     "rec": "8-8",
     "actual": 16,
     "elimWeek": 17,
@@ -3245,11 +3731,13 @@
     "pts": 0,
     "player": "Zack Martin",
     "pos": "G",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "DAL",
+    "tradedFrom": null
    },
    {
     "slot": 17,
-    "team": "DAL",
+    "team": "BAL",
     "rec": "8-8",
     "actual": 17,
     "elimWeek": 17,
@@ -3258,7 +3746,9 @@
     "pts": 0,
     "player": "C.J. Mosley",
     "pos": "LB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "BAL",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -3271,7 +3761,9 @@
     "pts": 0,
     "player": "Calvin Pryor",
     "pos": "DB",
-    "college": "Louisville"
+    "college": "Louisville",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 19,
@@ -3284,7 +3776,9 @@
     "pts": 0,
     "player": "Ja'Wuan James",
     "pos": "T",
-    "college": "Tennessee"
+    "college": "Tennessee",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -3297,7 +3791,9 @@
     "pts": 0,
     "player": "Brandin Cooks",
     "pos": "WR",
-    "college": "Oregon St."
+    "college": "Oregon St.",
+    "pickedBy": "NO",
+    "tradedFrom": "ARI"
    }
   ]
  },
@@ -3316,7 +3812,9 @@
     "pts": 9,
     "player": "Eric Fisher",
     "pos": "T",
-    "college": "Central Michigan"
+    "college": "Central Michigan",
+    "pickedBy": "KC",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -3329,7 +3827,9 @@
     "pts": 6,
     "player": "Luke Joeckel",
     "pos": "T",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "JAX",
+    "tradedFrom": null
    },
    {
     "slot": 3,
@@ -3342,7 +3842,9 @@
     "pts": 6,
     "player": "Dion Jordan",
     "pos": "DE",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "MIA",
+    "tradedFrom": "OAK"
    },
    {
     "slot": 4,
@@ -3355,7 +3857,9 @@
     "pts": 3,
     "player": "Lane Johnson",
     "pos": "T",
-    "college": "Oklahoma"
+    "college": "Oklahoma",
+    "pickedBy": "PHI",
+    "tradedFrom": null
    },
    {
     "slot": 5,
@@ -3368,7 +3872,9 @@
     "pts": 3,
     "player": "Ezekiel Ansah",
     "pos": "DE",
-    "college": "BYU"
+    "college": "BYU",
+    "pickedBy": "DET",
+    "tradedFrom": null
    },
    {
     "slot": 6,
@@ -3381,7 +3887,9 @@
     "pts": 3,
     "player": "Barkevious Mingo",
     "pos": "LB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "CLE",
+    "tradedFrom": null
    },
    {
     "slot": 7,
@@ -3394,7 +3902,9 @@
     "pts": 3,
     "player": "Jonathan Cooper",
     "pos": "G",
-    "college": "North Carolina"
+    "college": "North Carolina",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 8,
@@ -3407,7 +3917,9 @@
     "pts": 3,
     "player": "Tavon Austin",
     "pos": "WR",
-    "college": "West Virginia"
+    "college": "West Virginia",
+    "pickedBy": "STL",
+    "tradedFrom": "BUF"
    },
    {
     "slot": 9,
@@ -3420,7 +3932,9 @@
     "pts": 3,
     "player": "Dee Milliner",
     "pos": "DB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -3433,7 +3947,9 @@
     "pts": 0,
     "player": "Chance Warmack",
     "pos": "G",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -3446,7 +3962,9 @@
     "pts": 0,
     "player": "D.J. Fluker",
     "pos": "T",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "SD",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -3459,7 +3977,9 @@
     "pts": 0,
     "player": "D.J. Hayden",
     "pos": "DB",
-    "college": "Houston"
+    "college": "Houston",
+    "pickedBy": "OAK",
+    "tradedFrom": "MIA"
    },
    {
     "slot": 13,
@@ -3472,7 +3992,9 @@
     "pts": 0,
     "player": "Sheldon Richardson",
     "pos": "DT",
-    "college": "Missouri"
+    "college": "Missouri",
+    "pickedBy": "NYJ",
+    "tradedFrom": "TB"
    },
    {
     "slot": 14,
@@ -3485,7 +4007,9 @@
     "pts": 0,
     "player": "Star Lotulelei",
     "pos": "DT",
-    "college": "Utah"
+    "college": "Utah",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 15,
@@ -3498,7 +4022,9 @@
     "pts": 0,
     "player": "Kenny Vaccaro",
     "pos": "DB",
-    "college": "Texas"
+    "college": "Texas",
+    "pickedBy": "NO",
+    "tradedFrom": null
    },
    {
     "slot": 16,
@@ -3511,7 +4037,9 @@
     "pts": 0,
     "player": "EJ Manuel",
     "pos": "QB",
-    "college": "Florida St."
+    "college": "Florida St.",
+    "pickedBy": "BUF",
+    "tradedFrom": "STL"
    },
    {
     "slot": 17,
@@ -3524,7 +4052,9 @@
     "pts": 0,
     "player": "Jarvis Jones",
     "pos": "LB",
-    "college": "Georgia"
+    "college": "Georgia",
+    "pickedBy": "PIT",
+    "tradedFrom": null
    },
    {
     "slot": 18,
@@ -3537,7 +4067,9 @@
     "pts": 0,
     "player": "Eric Reid",
     "pos": "DB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "SF",
+    "tradedFrom": "DAL"
    },
    {
     "slot": 19,
@@ -3550,7 +4082,9 @@
     "pts": 0,
     "player": "Justin Pugh",
     "pos": "T",
-    "college": "Syracuse"
+    "college": "Syracuse",
+    "pickedBy": "NYG",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -3563,7 +4097,9 @@
     "pts": 0,
     "player": "Kyle Long",
     "pos": "G",
-    "college": "Oregon"
+    "college": "Oregon",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    }
   ]
  },
@@ -3582,7 +4118,9 @@
     "pts": 6,
     "player": "Andrew Luck",
     "pos": "QB",
-    "college": "Stanford"
+    "college": "Stanford",
+    "pickedBy": "IND",
+    "tradedFrom": null
    },
    {
     "slot": 2,
@@ -3595,7 +4133,9 @@
     "pts": 6,
     "player": "Robert Griffin III",
     "pos": "QB",
-    "college": "Baylor"
+    "college": "Baylor",
+    "pickedBy": "WAS",
+    "tradedFrom": "STL"
    },
    {
     "slot": 3,
@@ -3608,7 +4148,9 @@
     "pts": 6,
     "player": "Trent Richardson",
     "pos": "RB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "CLE",
+    "tradedFrom": "MIN"
    },
    {
     "slot": 4,
@@ -3621,7 +4163,9 @@
     "pts": 3,
     "player": "Matt Kalil",
     "pos": "T",
-    "college": "USC"
+    "college": "USC",
+    "pickedBy": "MIN",
+    "tradedFrom": "CLE"
    },
    {
     "slot": 5,
@@ -3634,7 +4178,9 @@
     "pts": 3,
     "player": "Justin Blackmon",
     "pos": "WR",
-    "college": "Oklahoma St."
+    "college": "Oklahoma St.",
+    "pickedBy": "JAX",
+    "tradedFrom": "TB"
    },
    {
     "slot": 6,
@@ -3647,7 +4193,9 @@
     "pts": 3,
     "player": "Morris Claiborne",
     "pos": "DB",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "DAL",
+    "tradedFrom": "WAS"
    },
    {
     "slot": 7,
@@ -3660,7 +4208,9 @@
     "pts": 3,
     "player": "Mark Barron",
     "pos": "DB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "TB",
+    "tradedFrom": "JAX"
    },
    {
     "slot": 8,
@@ -3673,7 +4223,9 @@
     "pts": 3,
     "player": "Ryan Tannehill",
     "pos": "QB",
-    "college": "Texas A&M"
+    "college": "Texas A&M",
+    "pickedBy": "MIA",
+    "tradedFrom": null
    },
    {
     "slot": 9,
@@ -3686,7 +4238,9 @@
     "pts": 3,
     "player": "Luke Kuechly",
     "pos": "LB",
-    "college": "Boston Col."
+    "college": "Boston Col.",
+    "pickedBy": "CAR",
+    "tradedFrom": null
    },
    {
     "slot": 10,
@@ -3699,7 +4253,9 @@
     "pts": 3,
     "player": "Stephon Gilmore",
     "pos": "DB",
-    "college": "South Carolina"
+    "college": "South Carolina",
+    "pickedBy": "BUF",
+    "tradedFrom": null
    },
    {
     "slot": 11,
@@ -3712,7 +4268,9 @@
     "pts": 3,
     "player": "Dontari Poe",
     "pos": "DT",
-    "college": "Memphis"
+    "college": "Memphis",
+    "pickedBy": "KC",
+    "tradedFrom": null
    },
    {
     "slot": 12,
@@ -3725,7 +4283,9 @@
     "pts": 0,
     "player": "Fletcher Cox",
     "pos": "DT",
-    "college": "Mississippi St."
+    "college": "Mississippi St.",
+    "pickedBy": "PHI",
+    "tradedFrom": "SEA"
    },
    {
     "slot": 13,
@@ -3738,7 +4298,9 @@
     "pts": 0,
     "player": "Michael Floyd",
     "pos": "WR",
-    "college": "Notre Dame"
+    "college": "Notre Dame",
+    "pickedBy": "ARI",
+    "tradedFrom": null
    },
    {
     "slot": 14,
@@ -3751,7 +4313,9 @@
     "pts": 0,
     "player": "Michael Brockers",
     "pos": "DT",
-    "college": "LSU"
+    "college": "LSU",
+    "pickedBy": "STL",
+    "tradedFrom": "DAL"
    },
    {
     "slot": 15,
@@ -3764,7 +4328,9 @@
     "pts": 0,
     "player": "Bruce Irvin",
     "pos": "DE",
-    "college": "West Virginia"
+    "college": "West Virginia",
+    "pickedBy": "SEA",
+    "tradedFrom": "PHI"
    },
    {
     "slot": 16,
@@ -3777,7 +4343,9 @@
     "pts": 0,
     "player": "Quinton Coples",
     "pos": "DE",
-    "college": "North Carolina"
+    "college": "North Carolina",
+    "pickedBy": "NYJ",
+    "tradedFrom": null
    },
    {
     "slot": 17,
@@ -3790,7 +4358,9 @@
     "pts": 0,
     "player": "Dre Kirkpatrick",
     "pos": "DB",
-    "college": "Alabama"
+    "college": "Alabama",
+    "pickedBy": "CIN",
+    "tradedFrom": "OAK"
    },
    {
     "slot": 18,
@@ -3803,7 +4373,9 @@
     "pts": 0,
     "player": "Melvin Ingram",
     "pos": "DE",
-    "college": "South Carolina"
+    "college": "South Carolina",
+    "pickedBy": "SD",
+    "tradedFrom": null
    },
    {
     "slot": 19,
@@ -3816,7 +4388,9 @@
     "pts": 0,
     "player": "Shea McClellin",
     "pos": "DE",
-    "college": "Boise St."
+    "college": "Boise St.",
+    "pickedBy": "CHI",
+    "tradedFrom": null
    },
    {
     "slot": 20,
@@ -3829,7 +4403,9 @@
     "pts": 0,
     "player": "Kendall Wright",
     "pos": "WR",
-    "college": "Baylor"
+    "college": "Baylor",
+    "pickedBy": "TEN",
+    "tradedFrom": null
    }
   ]
  }
